@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Suits World Zimbabwe - Harare's premier destination for bespoke formal wear. Experience precision tailoring and elegant style for life's biggest moments.">
+    <meta name="keywords"
+        content="suits, formal wear, Zimbabwe, Harare, bespoke, tailoring, wedding suits, executive suits, groomsmen">
+    <title>Suits World Zimbabwe | Precision. Elegance. You.</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">SUITS WORLD</div>
+            <div class="preloader-tagline">ZIMBABWE</div>
+            <div class="preloader-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav-container">
+            <a href="#hero" class="logo">
+                <span class="logo-main">SUITS WORLD</span>
+                <span class="logo-sub">ZIMBABWE</span>
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#collections" class="nav-link">Collections</a></li>
+                <li><a href="#concierge" class="nav-link">Style Concierge</a></li>
+                <li><a href="#packages" class="nav-link">Group Packages</a></li>
+                <li><a href="#visit" class="nav-link">Visit Us</a></li>
+                <li><a href="#consultation" class="nav-link cta-nav">Book Consultation</a></li>
+            </ul>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section - The Grand Entrance -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-wrapper">
+            <img src="assets/hero-bg.png" alt="Bespoke Suit Detail" class="hero-bg-image">
+            <div class="hero-overlay"></div>
+        </div>
+
+
+        <div class="hero-content">
+            <div class="hero-tagline">EST. HARARE</div>
+            <h1 class="hero-headline">
+                <span class="headline-word" data-delay="0">Precision.</span>
+                <span class="headline-word" data-delay="1">Elegance.</span>
+                <span class="headline-word" data-delay="2">You.</span>
+            </h1>
+            <p class="hero-description">
+                Your personal stylist for life's biggest moments. Bespoke formal wear crafted with uncompromising
+                attention to detail.
+            </p>
+            <div class="hero-cta-container">
+                <a href="#consultation" class="btn-primary">
+                    <span class="btn-text">Book a Private Style Consultation</span>
+                    <span class="btn-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </span>
+                </a>
+                <a href="#collections" class="btn-secondary">Explore Collections</a>
+            </div>
+        </div>
+
+        <div class="hero-scroll-indicator">
+            <span>Scroll to Discover</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Collections Gallery - Asymmetric Editorial -->
+    <section class="collections" id="collections">
+        <div class="collections-header">
+            <span class="section-label">THE COLLECTION</span>
+            <h2 class="section-title">Curated Excellence</h2>
+            <p class="section-description">Three pillars of distinction, crafted for the moments that define you.</p>
+        </div>
+
+        <div class="collections-grid">
+            <!-- The Executive Suite -->
+            <article class="collection-card collection-executive" data-collection="executive">
+                <div class="collection-image-wrapper">
+                    <img src="assets/executive-collection.png" alt="The Executive Suite - Business Formal Collection"
+                        class="collection-image">
+                    <div class="collection-overlay"></div>
+                </div>
+                <div class="collection-content">
+                    <span class="collection-number">01</span>
+                    <h3 class="collection-title">The Executive Suite</h3>
+                    <p class="collection-subtitle">Business & Professional</p>
+                    <p class="collection-description">
+                        Command every boardroom. Our executive collection features impeccably tailored suits in premium
+                        wool and fine blends, designed for the modern professional.
+                    </p>
+                    <ul class="collection-features">
+                        <li>Italian Wool Blends</li>
+                        <li>Peak & Notch Lapels</li>
+                        <li>Custom Fit Options</li>
+                    </ul>
+                    <a href="#" class="collection-link">
+                        <span>Explore Collection</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </div>
+            </article>
+
+            <!-- The Celebration Gala -->
+            <article class="collection-card collection-celebration" data-collection="celebration">
+                <div class="collection-image-wrapper">
+                    <img src="assets/wedding-collection.png" alt="The Celebration Gala - Wedding & Events Collection"
+                        class="collection-image">
+                    <div class="collection-overlay"></div>
+                </div>
+                <div class="collection-content">
+                    <span class="collection-number">02</span>
+                    <h3 class="collection-title">The Celebration Gala</h3>
+                    <p class="collection-subtitle">Weddings & Special Events</p>
+                    <p class="collection-description">
+                        Make memories in impeccable style. From classic black tuxedos to contemporary ivory dinner
+                        jackets, we dress you for life's most unforgettable moments.
+                    </p>
+                    <ul class="collection-features">
+                        <li>Tuxedos & Dinner Jackets</li>
+                        <li>Groomsmen Coordination</li>
+                        <li>Bespoke Tailoring</li>
+                    </ul>
+                    <a href="#" class="collection-link">
+                        <span>Explore Collection</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </div>
+            </article>
+
+            <!-- The Sartorial Details -->
+            <article class="collection-card collection-accessories" data-collection="accessories">
+                <div class="collection-image-wrapper">
+                    <img src="assets/accessories-collection.png" alt="The Sartorial Details - Premium Accessories"
+                        class="collection-image">
+                    <div class="collection-overlay"></div>
+                </div>
+                <div class="collection-content">
+                    <span class="collection-number">03</span>
+                    <h3 class="collection-title">The Sartorial Details</h3>
+                    <p class="collection-subtitle">Accessories & Finishing Touches</p>
+                    <p class="collection-description">
+                        Perfection lives in the details. Elevate any ensemble with our curated selection of premium
+                        shirts, waistcoats, cufflinks, and silk accessories.
+                    </p>
+                    <ul class="collection-features">
+                        <li>Silk Ties & Pocket Squares</li>
+                        <li>Premium Dress Shirts</li>
+                        <li>Waistcoats & Cufflinks</li>
+                    </ul>
+                    <a href="#" class="collection-link">
+                        <span>Explore Collection</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </div>
+            </article>
+        </div>
+
+        <!-- Background Shift Layer -->
+        <div class="collections-bg-shift" id="collectionsBg">
+            <div class="bg-image" data-bg="executive"></div>
+            <div class="bg-image" data-bg="celebration"></div>
+            <div class="bg-image" data-bg="accessories"></div>
+        </div>
+    </section>
+
+    <!-- The Digital Tailor - AI Style Concierge -->
+    <section class="concierge" id="concierge">
+        <div class="concierge-container">
+            <div class="concierge-visual">
+                <div class="concierge-image-frame">
+                    <img src="assets/tailoring-craftsmanship.png" alt="Master tailor at work" class="concierge-image">
+                    <div class="image-accent-line"></div>
+                </div>
+                <div class="craftsmanship-badge">
+                    <span class="badge-number">25+</span>
+                    <span class="badge-text">Years of Excellence</span>
+                </div>
+            </div>
+
+            <div class="concierge-content">
+                <span class="section-label">AI-POWERED STYLE</span>
+                <h2 class="section-title">The Digital Tailor</h2>
+                <p class="section-description">
+                    Let our intelligent style concierge guide you to the perfect match. Tell us about your event and
+                    build, and receive personalized recommendations from our curated collection.
+                </p>
+
+                <form class="style-concierge-form" id="styleConciergeForm">
+                    <div class="form-group">
+                        <label for="eventType">What's the occasion?</label>
+                        <select id="eventType" name="eventType" required>
+                            <option value="">Select your event</option>
+                            <option value="business">Business Meeting / Corporate Event</option>
+                            <option value="wedding-groom">Wedding - Groom</option>
+                            <option value="wedding-groomsman">Wedding - Groomsman</option>
+                            <option value="wedding-guest">Wedding Guest</option>
+                            <option value="gala">Gala / Black Tie Event</option>
+                            <option value="graduation">Graduation Ceremony</option>
+                            <option value="interview">Job Interview</option>
+                            <option value="everyday">Everyday Professional</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="height">Your Height</label>
+                            <select id="height" name="height" required>
+                                <option value="">Select height</option>
+                                <option value="short">Under 5'6" (168cm)</option>
+                                <option value="medium">5'6" - 5'10" (168-178cm)</option>
+                                <option value="tall">5'11" - 6'2" (180-188cm)</option>
+                                <option value="very-tall">Over 6'2" (188cm+)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="build">Your Build</label>
+                            <select id="build" name="build" required>
+                                <option value="">Select build</option>
+                                <option value="slim">Slim / Athletic</option>
+                                <option value="regular">Regular / Classic</option>
+                                <option value="athletic">Athletic / Muscular</option>
+                                <option value="broad">Broad / Full</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="colorPreference">Color Preference</label>
+                        <select id="colorPreference" name="colorPreference">
+                            <option value="">Any color</option>
+                            <option value="navy">Classic Navy</option>
+                            <option value="charcoal">Sophisticated Charcoal</option>
+                            <option value="black">Timeless Black</option>
+                            <option value="grey">Elegant Grey</option>
+                            <option value="tan">Warm Tan / Beige</option>
+                            <option value="burgundy">Bold Burgundy</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-primary btn-full">
+                        <span class="btn-text">Find My Perfect Match</span>
+                        <span class="btn-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                            </svg>
+                        </span>
+                    </button>
+                </form>
+
+                <!-- AI Recommendation Result -->
+                <div class="ai-recommendation" id="aiRecommendation">
+                    <div class="recommendation-header">
+                        <span class="recommendation-badge">AI RECOMMENDATION</span>
+                        <h4 class="recommendation-title">Your Perfect Match</h4>
+                    </div>
+                    <div class="recommendation-content" id="recommendationContent">
+                        <!-- Dynamic content will be inserted here -->
+                    </div>
+                    <div class="recommendation-actions">
+                        <a href="#consultation" class="btn-primary btn-small">Book a Fitting</a>
+                        <button class="btn-secondary btn-small" id="tryAgainBtn">Try Different Options</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Group Packages - Groomsmen & Corporate -->
+    <section class="packages" id="packages">
+        <div class="packages-header">
+            <span class="section-label">CONCIERGE SERVICE</span>
+            <h2 class="section-title">Group & Corporate Packages</h2>
+            <p class="section-description">Streamlined style solutions for weddings, corporate events, and group
+                occasions. Let us coordinate the perfect ensemble for your entire party.</p>
+        </div>
+
+        <div class="packages-grid">
+            <!-- Groomsmen Package -->
+            <div class="package-card">
+                <div class="package-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                        <circle cx="9" cy="7" r="4" />
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                    </svg>
+                </div>
+                <h3 class="package-title">The Groom's Party</h3>
+                <p class="package-subtitle">Wedding Collections</p>
+                <ul class="package-features">
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 6L9 17l-5-5" />
+                        </svg>
+                        Coordinated groomsmen styling
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 6L9 17l-5-5" />
+                        </svg>
+                        Group fitting appointments
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 6L9 17l-5-5" />
+                        </svg>
+                        Custom color matching
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 6L9 17l-5-5" />
+                        </svg>
+                        Bulk discount pricing
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 6L9 17l-5-5" />
+                        </svg>
+                        Wedding day delivery
+                    </li>
+                </ul>
+                <div class="package-pricing">
+                    <span class="price-label">Starting from</span>
+                    <span class="price-value">$199<span>/person</span></span>
+                </div>
+                <a href="#consultation" class="btn-primary btn-full">
+                    <span class="btn-text">Plan Your Wedding Party</span>
+                </a>
+            </div>
+
+            <!-- Corporate Package -->
+            <div class="package-card package-featured">
+                <div class="featured-badge">MOST POPULAR</div>
+                <div class="package-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M3 21h18" />
+                        <path d="M9 8h1" />
+                        <path d="M9 12h1" />
+                        <path d="M9 16h1" />
+                        <path d="M14 8h1" />
+                        <path d="M14 12h1" />
+                        <path d="M14 16h1" />
+                        <path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16" />
+                    </svg>
+                </div>
+                <h3 class="package-title">The Corporate Edge</h3>
+                <p class="package-subtitle">Business & Professional</p>
+                <ul class="package-features">
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 6L9 17l-5-5" />
+                        </svg>
+                        Executive team styling
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 6L9 17l-5-5" />
+                        </svg>
+                        On-site measurements
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 6L9 17l-5-5" />
+                        </svg>
+                        Company branding options
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 6L9 17l-5-5" />
+                        </svg>
+                        Priority alterations
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 6L9 17l-5-5" />
+                        </svg>
+                        Ongoing corporate account
+                    </li>
+                </ul>
+                <div class="package-pricing">
+                    <span class="price-label">Custom Quote</span>
+                    <span class="price-value">Tailored<span> to needs</span></span>
+                </div>
+                <a href="#consultation" class="btn-primary btn-full">
+                    <span class="btn-text">Request Corporate Quote</span>
+                </a>
+            </div>
+
+            <!-- Special Events Package -->
+            <div class="package-card">
+                <div class="package-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <polygon
+                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                    </svg>
+                </div>
+                <h3 class="package-title">The VIP Experience</h3>
+                <p class="package-subtitle">Exclusive Events</p>
+                <ul class="package-features">
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 6L9 17l-5-5" />
+                        </svg>
+                        Private after-hours appointments
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 6L9 17l-5-5" />
+                        </svg>
+                        Champagne consultation
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 6L9 17l-5-5" />
+                        </svg>
+                        Exclusive collection access
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 6L9 17l-5-5" />
+                        </svg>
+                        24-hour alterations
+                    </li>
+                    <li>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 6L9 17l-5-5" />
+                        </svg>
+                        Lifetime fit guarantee
+                    </li>
+                </ul>
+                <div class="package-pricing">
+                    <span class="price-label">Premium Service</span>
+                    <span class="price-value">$599<span>+</span></span>
+                </div>
+                <a href="#consultation" class="btn-primary btn-full">
+                    <span class="btn-text">Experience VIP Service</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visit Us Section -->
+    <section class="visit" id="visit">
+        <div class="visit-container">
+            <div class="visit-content">
+                <span class="section-label">HARARE'S PREMIER BOUTIQUE</span>
+                <h2 class="section-title">Visit Our Showroom</h2>
+                <p class="section-description">
+                    Experience the art of tailoring in person. Our flagship boutique awaits you in the heart of Harare,
+                    where tradition meets modern elegance.
+                </p>
+
+                <div class="visit-details">
+                    <div class="visit-detail">
+                        <div class="detail-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                        </div>
+                        <div class="detail-content">
+                            <h4>Our Location</h4>
+                            <p>Corner Samora Machel Avenue<br>& First Street<br>Harare CBD, Zimbabwe</p>
+                        </div>
+                    </div>
+
+                    <div class="visit-detail">
+                        <div class="detail-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="12 6 12 12 16 14" />
+                            </svg>
+                        </div>
+                        <div class="detail-content">
+                            <h4>Opening Hours</h4>
+                            <p>Monday - Friday: 8:00 AM - 6:00 PM<br>Saturday: 9:00 AM - 4:00 PM<br>Sunday: By
+                                Appointment</p>
+                        </div>
+                    </div>
+
+                    <div class="visit-detail">
+                        <div class="detail-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                        </div>
+                        <div class="detail-content">
+                            <h4>Get in Touch</h4>
+                            <p>+263 77 123 4567<br>style@suitsworldzw.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="visit-visual">
+                <div class="store-image-frame">
+                    <img src="assets/store-interior.png" alt="Suits World Zimbabwe showroom interior"
+                        class="store-image">
+                    <div class="image-overlay-badge">
+                        <span class="badge-icon">★</span>
+                        <span class="badge-text">4.9 Rating</span>
+                        <span class="badge-subtext">200+ Happy Clients</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultation Booking Section -->
+    <section class="consultation" id="consultation">
+        <div class="consultation-bg"></div>
+        <div class="consultation-container">
+            <div class="consultation-content">
+                <span class="section-label">YOUR JOURNEY BEGINS</span>
+                <h2 class="section-title">Book Your Private Style Consultation</h2>
+                <p class="section-description">
+                    Step into a world of personalized elegance. Our master stylists await to guide you to sartorial
+                    perfection.
+                </p>
+
+                <form class="consultation-form" id="consultationForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name</label>
+                            <input type="text" id="fullName" name="fullName" placeholder="Your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+263 7X XXX XXXX" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="consultationType">Consultation Type</label>
+                            <select id="consultationType" name="consultationType" required>
+                                <option value="">Select service needed</option>
+                                <option value="personal">Personal Styling</option>
+                                <option value="wedding">Wedding / Groom's Party</option>
+                                <option value="corporate">Corporate / Group</option>
+                                <option value="bespoke">Bespoke Tailoring</option>
+                                <option value="alterations">Alterations & Fitting</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="preferredDate">Preferred Date</label>
+                            <input type="date" id="preferredDate" name="preferredDate" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Tell Us About Your Style Goals</label>
+                        <textarea id="message" name="message" rows="4"
+                            placeholder="Describe your event, preferences, or any specific requirements..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary btn-full btn-glow">
+                        <span class="btn-text">Request Consultation</span>
+                        <span class="btn-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                            </svg>
+                        </span>
+                    </button>
+                </form>
+
+                <!-- Success Message -->
+                <div class="form-success" id="formSuccess">
+                    <div class="success-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                            <polyline points="22 4 12 14.01 9 11.01" />
+                        </svg>
+                    </div>
+                    <h4>Consultation Requested!</h4>
+                    <p>Our style concierge will contact you within 24 hours to confirm your appointment.</p>
+                </div>
+            </div>
+
+            <div class="consultation-visual">
+                <img src="assets/style-consultation.png" alt="Personal style consultation" class="consultation-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- The Bespoke Studio - Custom Suit Builder -->
+    <section class="bespoke-studio" id="bespoke">
+        <div class="bespoke-header">
+            <span class="section-label">CREATE YOUR MASTERPIECE</span>
+            <h2 class="section-title">The Bespoke Studio</h2>
+            <p class="section-description">
+                Design every detail of your garment. From fabric selection to lapel style, visualize your perfect suit
+                before the first stitch is sewn.
+            </p>
+        </div>
+
+        <div class="bespoke-interface">
+            <!-- Controls Panel -->
+            <div class="bespoke-controls">
+                <form id="bespokeForm">
+                    <!-- Step 1: Occasion -->
+                    <div class="control-group">
+                        <label class="control-label">1. The Occasion</label>
+                        <div class="option-grid">
+                            <label class="option-card">
+                                <input type="radio" name="occasion" value="business" checked>
+                                <span class="option-content">
+                                    <span class="option-title">Business</span>
+                                    <span class="option-desc">Boardroom & Daily</span>
+                                </span>
+                            </label>
+                            <label class="option-card">
+                                <input type="radio" name="occasion" value="wedding">
+                                <span class="option-content">
+                                    <span class="option-title">Wedding</span>
+                                    <span class="option-desc">Groom & Black Tie</span>
+                                </span>
+                            </label>
+                            <label class="option-card">
+                                <input type="radio" name="occasion" value="casual">
+                                <span class="option-content">
+                                    <span class="option-title">Smart Casual</span>
+                                    <span class="option-desc">Social & Events</span>
+                                </span>
+                            </label>
+                            <label class="option-card">
+                                <input type="radio" name="occasion" value="summer">
+                                <span class="option-content">
+                                    <span class="option-title">Summer/Day</span>
+                                    <span class="option-desc">Light & Breezy</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Fabric Selection (Visual) -->
+                    <div class="control-group">
+                        <label class="control-label">2. Select Your Fabric</label>
+                        <div class="fabric-grid">
+                            <label class="fabric-option">
+                                <input type="radio" name="fabric" value="scabal" checked>
+                                <span class="fabric-swatch">
+                                    <img src="assets/texture-wool-navy.png" alt="Navy Wool">
+                                </span>
+                                <span class="fabric-label">Navy Wool</span>
+                            </label>
+                            <label class="fabric-option">
+                                <input type="radio" name="fabric" value="velvet">
+                                <span class="fabric-swatch">
+                                    <img src="assets/texture-velvet-black.png" alt="Black Velvet">
+                                </span>
+                                <span class="fabric-label">Black Velvet</span>
+                            </label>
+                            <label class="fabric-option">
+                                <input type="radio" name="fabric" value="tweed">
+                                <span class="fabric-swatch">
+                                    <img src="assets/texture-tweed-grey.png" alt="Grey Tweed">
+                                </span>
+                                <span class="fabric-label">Grey Tweed</span>
+                            </label>
+                            <label class="fabric-option">
+                                <input type="radio" name="fabric" value="linen">
+                                <span class="fabric-swatch">
+                                    <img src="assets/texture-linen-beige.png" alt="Beige Linen">
+                                </span>
+                                <span class="fabric-label">Irish Linen</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Style Details -->
+                    <div class="control-row">
+                        <div class="control-group">
+                            <label class="control-label">3. Lapel Style</label>
+                            <select name="lapel" class="styled-select">
+                                <option value="notch">Classic Notch</option>
+                                <option value="peak">Assertive Peak</option>
+                                <option value="shawl">Elegant Shawl</option>
+                            </select>
+                        </div>
+                        <div class="control-group">
+                            <label class="control-label">4. Fit</label>
+                            <select name="fit" class="styled-select">
+                                <option value="slim">Modern Slim</option>
+                                <option value="tailored">Classic Tailored</option>
+                                <option value="relaxed">Relaxed Comfort</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Step 4: Buttons -->
+                    <div class="control-group">
+                        <label class="control-label">5. Button Configuration</label>
+                        <div class="radio-pill-group">
+                            <label>
+                                <input type="radio" name="buttons" value="1" checked>
+                                <span>1 Button</span>
+                            </label>
+                            <label>
+                                <input type="radio" name="buttons" value="2">
+                                <span>2 Buttons</span>
+                            </label>
+                            <label>
+                                <input type="radio" name="buttons" value="double">
+                                <span>Double Breasted</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="bespoke-action">
+                        <p class="price-estimate">Estimated Value: <span id="priceValue">$1,250</span></p>
+                        <button type="button" id="saveDesignBtn" class="btn-primary btn-full">
+                            <span class="btn-text">Save Design & Book Fitting</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Visual Preview Panel -->
+            <div class="bespoke-preview">
+                <div class="preview-frame-container">
+                    <div class="preview-frame">
+                        <img src="assets/bespoke-navy-business.png" id="bespokePreviewImage" alt="Custom Suit Preview"
+                            class="preview-image">
+                        <div class="preview-overlay">
+                            <div class="swatch-overlay"></div>
+                        </div>
+                    </div>
+
+                    <!-- Floating Specs Card -->
+                    <div class="preview-specs">
+                        <h4 class="specs-title">Current Configuration</h4>
+                        <ul class="specs-list" id="specsList">
+                            <li><strong>Occasion:</strong> Business</li>
+                            <li><strong>Fabric:</strong> Scabal Super 120s Wool</li>
+                            <li><strong>Style:</strong> Notch Lapel, 2 Buttons</li>
+                            <li><strong>Fit:</strong> Modern Slim</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="#hero" class="footer-logo">
+                        <span class="logo-main">SUITS WORLD</span>
+                        <span class="logo-sub">ZIMBABWE</span>
+                    </a>
+                    <p class="footer-tagline">Your personal stylist for life's biggest moments.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter/X">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4l11.733 16h4.267l-11.733-16zM4 20l6.4-8M20 4l-6.4 8" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Collections</h4>
+                        <ul>
+                            <li><a href="#collections">Executive Suite</a></li>
+                            <li><a href="#collections">Celebration Gala</a></li>
+                            <li><a href="#collections">Sartorial Details</a></li>
+                            <li><a href="#packages">Group Packages</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#concierge">Style Concierge</a></li>
+                            <li><a href="#consultation">Book Consultation</a></li>
+                            <li><a href="#packages">Corporate Accounts</a></li>
+                            <li><a href="#">Alterations</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Visit Us</h4>
+                        <ul>
+                            <li>Samora Machel & First Street</li>
+                            <li>Harare CBD, Zimbabwe</li>
+                            <li>Mon-Fri: 8AM - 6PM</li>
+                            <li>Sat: 9AM - 4PM</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Suits World Zimbabwe. All rights reserved.</p>
+                <p>Crafted with precision in Harare.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Master Stylist Button -->
+    <a href="https://wa.me/263771234567?text=Hello%20Suits%20World!%20I'm%20interested%20in%20a%20style%20consultation."
+        class="whatsapp-btn" id="whatsappBtn" aria-label="Chat on WhatsApp">
+        <div class="whatsapp-pulse"></div>
+        <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+        </svg>
+        <span class="whatsapp-label">Chat with Our Stylist</span>
+    </a>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
